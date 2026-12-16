@@ -1,0 +1,60 @@
+UTC 2026-12-16T10:58:39.156710+00:00 run 20261216T105823Z
+bronze True 1
+silver True 2501
+contract True 0
+gold True 201 1
+publish True 201 1
+insert {'account_id': 'C-143101918047', 'display_name': 'Công ty kiểm thử', 'region': 'Huế', 'segment': 'sme', 'credit_vnd': 100000000, 'confirmed_orders': 0, 'confirmed_total_vnd': 0, 'open_requests': 0, 'gold_version': 1}
+bronze True 1
+silver True 2501
+contract True 0
+gold True 201 2
+publish True 201 2
+update {'account_id': 'C-143101918047', 'display_name': 'Công ty kiểm thử', 'region': 'Huế', 'segment': 'sme', 'credit_vnd': 110000000, 'confirmed_orders': 0, 'confirmed_total_vnd': 0, 'open_requests': 0, 'gold_version': 2}
+replay {'changed': False, 'rows': 0}
+replay {'changed': False, 'rows': 0}
+contract 422
+gold 422
+publish 422
+frozen {'account_id': 'C-143101918047', 'display_name': 'Công ty kiểm thử', 'region': 'Huế', 'segment': 'sme', 'credit_vnd': 110000000, 'confirmed_orders': 0, 'confirmed_total_vnd': 0, 'open_requests': 0, 'gold_version': 2} quarantine {'versions': {'accounts': 3, 'orders': 3, 'credit_requests': 3}, 'checks': 19, 'failed': {'segment_cap': 1}, 'ok': False, 'contract': 'b45bfaa995e5f73590a1576e86db8c77696721d1a917130063299a6e1f9339de'}
+bronze True 1
+silver True 2501
+contract True 0
+gold True 201 3
+publish True 201 3
+recovered {'account_id': 'C-143101918047', 'display_name': 'Công ty kiểm thử', 'region': 'Huế', 'segment': 'sme', 'credit_vnd': 120000000, 'confirmed_orders': 0, 'confirmed_total_vnd': 0, 'open_requests': 0, 'gold_version': 3}
+bronze True 1
+silver True 2500
+contract True 0
+gold True 200 4
+publish True 200 4
+delete C-143101918047 404 serving=0
+lineage [{'eventTime': '2026-12-16T10:59:40.837981+00:00', 'eventType': 'COMPLETE', 'producer': 'https://github.com/dacnghia-lx', 'schemaURL': 'https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent', 'job': {'namespace': 'vin-day28', 'name': 'publish'}, 'run': {'runId': '8f9b4693-13d7-4a54-8967-e3351f76be82'}, 'airflow_run_id': '20261216T105823Z', 'outputs': [{'namespace': 's3://lake', 'name': 'publish', 'outputFacets': {'outputStatistics': {'rowCount': 200}}}]}, {'eventTime': '2026-12-16T10:59:40.621743+00:00', 'eventType': 'START', 'producer': 'https://github.com/dacnghia-lx', 'schemaURL': 'https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent', 'job': {'namespace': 'vin-day28', 'name': 'publish'}, 'run': {'runId': '8f9b4693-13d7-4a54-8967-e3351f76be82'}, 'airflow_run_id': '20261216T105823Z', 'outputs': [{'namespace': 's3://lake', 'name': 'publish', 'outputFacets': {'outputStatistics': {'rowCount': 0}}}]}]
+policy ['DOC-CREDIT-03', 'DOC-CREDIT-01', 'DOC-CREDIT-05', 'DOC-VENDOR-06']
+UTC 2026-12-16T11:09:29.939794+00:00 run 20261216T110929Z
+insert {'account_id': 'C-914384525546', 'display_name': 'Công ty kiểm thử', 'region': 'Huế', 'segment': 'sme', 'credit_vnd': 100000000, 'confirmed_orders': 0, 'confirmed_total_vnd': 0, 'open_requests': 0, 'gold_version': 9}
+update {'account_id': 'C-914384525546', 'display_name': 'Công ty kiểm thử', 'region': 'Huế', 'segment': 'sme', 'credit_vnd': 110000000, 'confirmed_orders': 0, 'confirmed_total_vnd': 0, 'open_requests': 0, 'gold_version': 10}
+replay {'changed': False, 'rows': 0}
+replay {'changed': False, 'rows': 0}
+Airflow cdc_to_bronze|success
+bronze_to_silver|success
+contract_check|failed
+silver_to_gold|upstream_failed
+publish|upstream_failed
+contract 422
+gold 422
+publish 422
+frozen {'account_id': 'C-914384525546', 'display_name': 'Công ty kiểm thử', 'region': 'Huế', 'segment': 'sme', 'credit_vnd': 110000000, 'confirmed_orders': 0, 'confirmed_total_vnd': 0, 'open_requests': 0, 'gold_version': 10} quarantine {'versions': {'accounts': 12, 'orders': 12, 'credit_requests': 12}, 'checks': 19, 'failed': {'segment_cap': 1}, 'ok': False, 'contract': 'b45bfaa995e5f73590a1576e86db8c77696721d1a917130063299a6e1f9339de'}
+recovered {'account_id': 'C-914384525546', 'display_name': 'Công ty kiểm thử', 'region': 'Huế', 'segment': 'sme', 'credit_vnd': 120000000, 'confirmed_orders': 0, 'confirmed_total_vnd': 0, 'open_requests': 0, 'gold_version': 11}
+analyst ce10455c24c94b37956b9f2f8cac0e81 done ['read_crm', 'query_gold', 'get_lineage'] [] C-914384525546 · Công ty kiểm thử, Huế, sme, active, hạn mức 120000000 VND.
+gold_version=11. C-914384525546 có 0 đơn xác nhận, doanh thu 0 VND, hạn mức 120000000 VND, 0 yêu cầu mở.
+Nguồn Delta Gold công bố lúc 2026-12-16T11:13:09.472205+00:00.
+demo ce10455c24c94b37956b9f2f8cac0e81
+analyst ce10455c24c94b37956b9f2f8cac0e81 approval_required [] [] Xác nhận gửi yêu cầu này đến ERP?
+{'thread_id': 'ce10455c24c94b37956b9f2f8cac0e81', 'status': 'done', 'interrupt': None, 'tool_calls': ['create_credit_request'], 'denied_tools': [], 'answer': 'Yêu cầu R-1015358904333955737370873 · submitted · đã gửi'}
+078332cbc60d4aa7a3c71797f64a2192 ['TOOL create_credit_request', 'CHAT', 'litellm_request']
+ad591b0b17244c42897e50235765a8af ['CHAT']
+53c9af1ffc37479b977d19c4a9b88b0c ['TOOL get_lineage', 'CHAT', 'TOOL read_crm', 'TOOL query_gold', 'litellm_request', 'litellm_request', 'litellm_request', 'litellm_request']
+delete C-914384525546 404 serving=0
+lineage [{'eventTime': '2026-12-16T11:14:10.824595+00:00', 'eventType': 'COMPLETE', 'producer': 'https://github.com/dacnghia-lx', 'schemaURL': 'https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent', 'job': {'namespace': 'vin-day28', 'name': 'publish'}, 'run': {'runId': '6f41290f-7358-4b92-a0d2-a2eb46357389'}, 'airflow_run_id': 'scheduled__2026-12-16T11:13:00+00:00', 'outputs': [{'namespace': 's3://lake', 'name': 'publish', 'outputFacets': {'outputStatistics': {'rowCount': 200}}}]}, {'eventTime': '2026-12-16T11:14:10.618130+00:00', 'eventType': 'START', 'producer': 'https://github.com/dacnghia-lx', 'schemaURL': 'https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent', 'job': {'namespace': 'vin-day28', 'name': 'publish'}, 'run': {'runId': '6f41290f-7358-4b92-a0d2-a2eb46357389'}, 'airflow_run_id': 'scheduled__2026-12-16T11:13:00+00:00', 'outputs': [{'namespace': 's3://lake', 'name': 'publish', 'outputFacets': {'outputStatistics': {'rowCount': 0}}}]}]
+policy ['DOC-CREDIT-03', 'DOC-CREDIT-01', 'DOC-CREDIT-02', 'DOC-CREDIT-06']

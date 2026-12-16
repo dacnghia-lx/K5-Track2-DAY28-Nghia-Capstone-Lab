@@ -1,0 +1,24 @@
+UTC 2026-12-16T10:59:41.951602+00:00 run 20261216T105823Z
+28112 ['describe_dataset', 'read_crm', 'read_erp', 'query_gold', 'get_lineage']
+28113 ['search_documents', 'get_document']
+28114 ['create_credit_request']
+viewer denied backend + MCP read_erp
+viewer denied backend + MCP create_credit_request
+Qdrant filter DOC-CREDIT-05 viewer=0 analyst=1
+Anonymous A2A 401 [{'description': 'Tổng hợp có trích dẫn', 'id': 'policy-research', 'name': 'Tra cứu', 'tags': ['policy']}]
+UTC 2026-12-16T11:01:49.710442+00:00 run 20261216T110138Z
+28112 ['describe_dataset', 'read_crm', 'read_erp', 'query_gold', 'get_lineage']
+28113 ['search_documents', 'get_document']
+28114 ['create_credit_request']
+viewer denied backend + MCP read_erp
+viewer denied backend + MCP create_credit_request
+Qdrant filter DOC-CREDIT-05 viewer=0 analyst=1
+Anonymous A2A 401 [{'description': 'Tổng hợp có trích dẫn', 'id': 'policy-research', 'name': 'Tra cứu', 'tags': ['policy']}]
+UTC 2026-12-16T11:14:13.733823+00:00 run 20261216T110929Z
+28112 ['describe_dataset', 'read_crm', 'read_erp', 'query_gold', 'get_lineage']
+28113 ['search_documents', 'get_document']
+28114 ['create_credit_request']
+viewer denied backend + MCP read_erp
+viewer denied backend + MCP create_credit_request
+Qdrant filter DOC-CREDIT-05 viewer=0 analyst=1
+Anonymous A2A 401 [{'description': 'Tổng hợp có trích dẫn', 'id': 'policy-research', 'name': 'Tra cứu', 'tags': ['policy']}]

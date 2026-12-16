@@ -1,0 +1,98 @@
+UTC 2026-12-16T11:05:17.483113+00:00 run 20261216T110517Z
+agent-api Up 2 minutes (healthy)
+airflow Up 2 minutes (healthy)
+clickhouse Up 7 minutes (healthy)
+connect Up 7 minutes (healthy)
+grafana Up 8 minutes (healthy)
+kafka Up 8 minutes (healthy)
+langfuse-web Up 2 minutes (healthy)
+langfuse-worker Up About a minute (healthy)
+litellm Up 8 minutes (healthy)
+mcp-actions Up 8 minutes (healthy)
+mcp-data Up 8 minutes (healthy)
+mcp-knowledge Up 3 minutes (healthy)
+minio Up 8 minutes (healthy)
+pipeline Up 8 minutes (healthy)
+postgres Up 8 minutes (healthy)
+prometheus Up 3 minutes (healthy)
+qdrant Up 8 minutes (healthy)
+qwen Up 8 minutes (healthy)
+redis Up 8 minutes (healthy)
+research-agent Up 8 minutes (healthy)
+sandbox-runner Up 8 minutes (healthy)
+scheduler Up About a minute (health: starting)
+vllm-embedding Up 8 minutes (healthy)
+vin-day28-agent-api-1 82.56MiB / 512MiB
+vin-day28-airflow-1 758MiB / 1.416GiB
+vin-day28-clickhouse-1 302.6MiB / 1.416GiB
+vin-day28-connect-1 353.7MiB / 950MiB
+vin-day28-grafana-1 107.4MiB / 400MiB
+vin-day28-kafka-1 197.6MiB / 850MiB
+vin-day28-langfuse-web-1 1.167GiB / 2.051GiB
+vin-day28-langfuse-worker-1 427.1MiB / 1.074GiB
+vin-day28-litellm-1 729.3MiB / 1.758GiB
+vin-day28-mcp-actions-1 40.95MiB / 384MiB
+vin-day28-mcp-data-1 46.05MiB / 384MiB
+vin-day28-mcp-knowledge-1 57.32MiB / 384MiB
+vin-day28-minio-1 130MiB / 640MiB
+vin-day28-pipeline-1 206.5MiB / 1.416GiB
+vin-day28-postgres-1 145.9MiB / 850MiB
+vin-day28-prometheus-1 123.5MiB / 400MiB
+vin-day28-qdrant-1 106.6MiB / 512MiB
+vin-day28-qwen-1 1.033GiB / 1.807GiB
+vin-day28-redis-1 12.74MiB / 256MiB
+vin-day28-research-agent-1 36.1MiB / 384MiB
+vin-day28-sandbox-runner-1 32.9MiB / 384MiB
+vin-day28-scheduler-1 380.6MiB / 1.416GiB
+vin-day28-vllm-embedding-1 217.4MiB / 850MiB
+DAGs cdc_lake|success|2026-12-16 11:04:00+00
+cdc_lake|success|2026-12-16 11:03:00+00
+document_index|success|2026-12-16 10:50:00+00
+Gold {'versions': {'accounts': 6, 'orders': 6, 'credit_requests': 6}, 'gold_version': 5, 'region_version': 5, 'bronze': 6, 'source_ms': 1797418961323, 'published_at': '2026-12-16T11:05:10.323864+00:00', 'published_seconds': 1797419110.3238585, 'cdc_delay': 149.00085854530334}
+UTC 2026-12-16T11:09:28.593584+00:00 run 20261216T110745Z
+agent-api Up 2 minutes (healthy)
+airflow Up 7 minutes (healthy)
+clickhouse Up 11 minutes (healthy)
+connect Up 11 minutes (healthy)
+grafana Up 13 minutes (healthy)
+kafka Up 12 minutes (healthy)
+langfuse-web Up 6 minutes (healthy)
+langfuse-worker Up 5 minutes (healthy)
+litellm Up 12 minutes (healthy)
+mcp-actions Up 13 minutes (healthy)
+mcp-data Up 13 minutes (healthy)
+mcp-knowledge Up 7 minutes (healthy)
+minio Up 13 minutes (healthy)
+pipeline Up 33 seconds (healthy)
+postgres Up 12 minutes (healthy)
+prometheus Up 7 minutes (healthy)
+qdrant Up 13 minutes (healthy)
+qwen Up 12 minutes (healthy)
+redis Up 12 minutes (healthy)
+research-agent Up 13 minutes (healthy)
+sandbox-runner Up 13 minutes (healthy)
+scheduler Up 3 minutes (healthy)
+vllm-embedding Up 12 minutes (healthy)
+vin-day28-agent-api-1 76.43MiB / 512MiB
+vin-day28-airflow-1 715MiB / 1.416GiB
+vin-day28-clickhouse-1 366.9MiB / 1.416GiB
+vin-day28-connect-1 357.1MiB / 950MiB
+vin-day28-grafana-1 153.9MiB / 400MiB
+vin-day28-kafka-1 189.8MiB / 850MiB
+vin-day28-langfuse-web-1 943.2MiB / 2.051GiB
+vin-day28-langfuse-worker-1 374.5MiB / 1.074GiB
+vin-day28-litellm-1 627.5MiB / 1.758GiB
+vin-day28-mcp-actions-1 36.73MiB / 384MiB
+vin-day28-mcp-data-1 56.46MiB / 384MiB
+vin-day28-mcp-knowledge-1 56.47MiB / 384MiB
+vin-day28-minio-1 269.3MiB / 640MiB
+vin-day28-pipeline-1 179.8MiB / 1.416GiB
+vin-day28-postgres-1 157.6MiB / 850MiB
+vin-day28-prometheus-1 83.83MiB / 400MiB
+vin-day28-qdrant-1 47.29MiB / 512MiB
+vin-day28-qwen-1 678.6MiB / 1.807GiB
+vin-day28-redis-1 8.793MiB / 256MiB
+vin-day28-research-agent-1 32.94MiB / 384MiB
+vin-day28-sandbox-runner-1 29.2MiB / 384MiB
+vin-day28-scheduler-1 395.1MiB / 1.416GiB
+vin-day28-vllm-embedding-1 195.9MiB / 850MiB

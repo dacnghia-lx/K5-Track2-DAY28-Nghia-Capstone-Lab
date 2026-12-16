@@ -1,0 +1,22 @@
+UTC 2026-12-16T10:59:13.293017+00:00 run 20261216T105817Z
+/var/run/postgresql:5432 - accepting connections
+wal_level logical vector 1.0.0
+buckets ['artifacts', 'lake', 'langfuse']
+Qdrant missing key 401
+LiteLLM "I'm alive!"
+LiteLLM invalid key 401
+llm Chào bạn! Tôi là Qwen, một trợ lý ảo được tạo ra bởi Alibaba Cloud. Tôi có thể giúp
+embed 384 {'completion_tokens': 0, 'prompt_tokens': 4, 'total_tokens': 4, 'completion_tokens_details': None, 'prompt_tokens_details': None}
+UTC 2026-12-16T11:01:38.615028+00:00 run 20261216T110138Z
+/var/run/postgresql:5432 - accepting connections
+wal_level logical vector 1.0.0
+buckets ['artifacts', 'lake', 'langfuse']
+Qdrant missing key 401
+LiteLLM "I'm alive!"
+LiteLLM invalid key 401
+llm Xin chào! Tôi là Qwen, một trợ lý AI được tạo ra bởi Alibaba Cloud. Bạn cần tôi giúp gì
+embed 384 {'completion_tokens': 0, 'prompt_tokens': 4, 'total_tokens': 4, 'completion_tokens_details': None, 'prompt_tokens_details': None}
+LiteLLM metric families 112
+spend records embed|9|0
+llm|6|0
+|21|0

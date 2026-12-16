@@ -1,0 +1,10 @@
+2026-12-16T11:11:49.633394+00:00 read-only probes
+CRM via LiteLLM MCP, parallelism=3, n=12, wall=0.928s
+p50=0.218s p95=0.262s
+28112 missing and invalid JWT: 401
+28113 missing and invalid JWT: 401
+28114 missing and invalid JWT: 401
+invalid JWT=401 direct write=403 viewer A2A=403 unknown tool=404
+ERP credit_requests count unchanged 305
+Check independently aggregated Silver revenue against Gold and serving
+gold_version 10 rows 201 sum VND 166224000000 mismatches 0

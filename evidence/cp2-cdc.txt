@@ -1,0 +1,14 @@
+UTC 2026-12-16T10:57:45.554895+00:00 run 20261216T105745Z
+seed 28 x2 identical, seed 29 different {'accounts.csv': '41637f8f7eb9d5c18f3c04bc38775f9a2d33a97fe424120b73f9011125ea17b6', 'credit_requests.csv': 'a07f617bf9dde2c509103483429175ea13864ea23e059f4e10a933f0398c6703', 'documents.json': '7ecd19da683165d3866b8c4e80355b78c4b0a6a8ad24c9fd5c21cdad4cd66564', 'orders.csv': '9a1b0fd0f45be2b86eb5cd4e828c6f114785e8986b3365f9e98c34246a664287'}
+UTC 2026-12-16T10:58:39.156714+00:00 run 20261216T105817Z
+seed 28 x2 identical, seed 29 different {'accounts.csv': '41637f8f7eb9d5c18f3c04bc38775f9a2d33a97fe424120b73f9011125ea17b6', 'credit_requests.csv': 'a07f617bf9dde2c509103483429175ea13864ea23e059f4e10a933f0398c6703', 'documents.json': '7ecd19da683165d3866b8c4e80355b78c4b0a6a8ad24c9fd5c21cdad4cd66564', 'orders.csv': '9a1b0fd0f45be2b86eb5cd4e828c6f114785e8986b3365f9e98c34246a664287'}
+{'name': 'day28', 'connector': {'state': 'UNASSIGNED', 'worker_id': '172.24.0.5:8083'}, 'tasks': [{'id': 0, 'state': 'RUNNING', 'worker_id': '172.24.0.5:8083'}], 'type': 'unknown'}
+source 201|2000|300
+[('vin.crm.accounts', 'r', 200, 199), ('vin.erp.credit_requests', 'r', 300, 299), ('vin.erp.orders', 'r', 2000, 1999)]
+{'bronze/cdc': {'version': 1, 'rows': 2501}, 'bronze/documents': {'version': 0, 'rows': 1}, 'silver/documents': {'version': 0, 'rows': 43}, 'gold/account_facts': {'version': 0, 'rows': 200}, 'gold/region_summary': {'version': 0, 'rows': 8}, 'silver/accounts': {'version': 1, 'rows': 201}, 'silver/orders': {'version': 1, 'rows': 2000}, 'silver/credit_requests': {'version': 1, 'rows': 300}}
+UTC 2026-12-16T11:01:46.613446+00:00 run 20261216T110138Z
+seed 28 x2 identical, seed 29 different {'accounts.csv': '41637f8f7eb9d5c18f3c04bc38775f9a2d33a97fe424120b73f9011125ea17b6', 'credit_requests.csv': 'a07f617bf9dde2c509103483429175ea13864ea23e059f4e10a933f0398c6703', 'documents.json': '7ecd19da683165d3866b8c4e80355b78c4b0a6a8ad24c9fd5c21cdad4cd66564', 'orders.csv': '9a1b0fd0f45be2b86eb5cd4e828c6f114785e8986b3365f9e98c34246a664287'}
+{'name': 'day28', 'connector': {'state': 'RUNNING', 'worker_id': '172.24.0.11:8083'}, 'tasks': [{'id': 0, 'state': 'RUNNING', 'worker_id': '172.24.0.11:8083'}], 'type': 'source'}
+source 200|2000|300
+[('vin.crm.accounts', 'c', 1, 200), ('vin.crm.accounts', 'd', 1, 204), ('vin.crm.accounts', 'r', 200, 199), ('vin.crm.accounts', 'u', 3, 203), ('vin.erp.credit_requests', 'r', 300, 299), ('vin.erp.orders', 'r', 2000, 1999)]
+{'bronze/cdc': {'version': 5, 'rows': 2505}, 'bronze/documents': {'version': 0, 'rows': 1}, 'silver/documents': {'version': 0, 'rows': 43}, 'gold/account_facts': {'version': 4, 'rows': 200}, 'gold/region_summary': {'version': 4, 'rows': 8}, 'silver/accounts': {'version': 5, 'rows': 200}, 'silver/orders': {'version': 5, 'rows': 2000}, 'silver/credit_requests': {'version': 5, 'rows': 300}}

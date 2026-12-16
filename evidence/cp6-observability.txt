@@ -1,0 +1,6 @@
+UTC 2026-12-16T11:07:45.119348+00:00 run 20261216T110745Z
+[('agent-api', 'up'), ('litellm', 'up'), ('mcp-actions', 'up'), ('mcp-data', 'up'), ('mcp-knowledge', 'up'), ('pipeline', 'up'), ('prometheus', 'up'), ('qdrant', 'up'), ('research-agent', 'up'), ('sandbox-runner', 'up')]
+rules ['day28:availability_1h', 'day28:latency_p95_5m', 'ChatUnavailable', 'ChatSlow', 'PipelineStalled', 'PipelineErrors', 'ScrapeDown']
+ScrapeDown firing
+ScrapeDown resolved
+traces [('agent-chat', '08e03e6ec5dc49be8255cfe33c200511'), ('litellm-acompletion', '04c2a5046b46f17831850e4028bd7057'), ('litellm-aembedding', '2cba5c626855cc078385d8e04c53d739'), ('litellm-call_mcp_tool', 'aa2a4b51247d4dbc37952b7f58658f57')]

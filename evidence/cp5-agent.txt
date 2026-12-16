@@ -1,0 +1,22 @@
+UTC 2026-12-16T10:59:42.713186+00:00 run 20261216T105823Z
+runtime {'kernel': '6.18.58.1-microsoft-standard-WSL2', 'runtime': 'runc'}
+UTC 2026-12-16T11:01:50.380633+00:00 run 20261216T110138Z
+runtime {'kernel': '6.18.58.1-microsoft-standard-WSL2', 'runtime': 'runc'}
+{'exit_code': 0, 'timed_out': False, 'stdout': '65534\n', 'stderr': '', 'oom_killed': False, 'runtime': 'runc', 'seconds': 0.757}
+{'exit_code': 1, 'timed_out': False, 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "<string>", line 1, in <module>\nOSError: [Errno 30] Read-only file system: \'/blocked\'\n', 'oom_killed': False, 'runtime': 'runc', 'seconds': 0.623}
+{'exit_code': 1, 'timed_out': False, 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "<string>", line 1, in <module>\n  File "/usr/local/lib/python3.12/socket.py", line 841, in create_connection\n    for res in getaddrinfo(host, port, 0, SOCK_STREAM):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/usr/local/lib/python3.12/socket.py", line 978, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -3] Temporary failure in name resolution\n', 'oom_killed': False, 'runtime': 'runc', 'seconds': 0.592}
+analyst 33ff4edab46b4cbda681a68c74e9f60b approval_required [] [] Xác nhận gửi yêu cầu này đến ERP?
+{'thread_id': '33ff4edab46b4cbda681a68c74e9f60b', 'status': 'done', 'interrupt': None, 'tool_calls': ['create_credit_request'], 'denied_tools': [], 'answer': 'Yêu cầu R-953988897947070706030493 · submitted · đã gửi'}
+analyst 33ff4edab46b4cbda681a68c74e9f60b approval_required [] [] Xác nhận gửi yêu cầu này đến ERP?
+{'thread_id': '33ff4edab46b4cbda681a68c74e9f60b', 'status': 'done', 'interrupt': None, 'tool_calls': ['create_credit_request'], 'denied_tools': [], 'answer': 'Yêu cầu R-953988897947070706030493 · submitted · đã tồn tại'}
+viewer=403 replay adds 0 rows
+UTC 2026-12-16T11:14:14.232101+00:00 run 20261216T110929Z
+runtime {'kernel': '6.18.58.1-microsoft-standard-WSL2', 'runtime': 'runc'}
+{'exit_code': 0, 'timed_out': False, 'stdout': '65534\n', 'stderr': '', 'oom_killed': False, 'runtime': 'runc', 'seconds': 0.977}
+{'exit_code': 1, 'timed_out': False, 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "<string>", line 1, in <module>\nOSError: [Errno 30] Read-only file system: \'/blocked\'\n', 'oom_killed': False, 'runtime': 'runc', 'seconds': 0.623}
+{'exit_code': 1, 'timed_out': False, 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "<string>", line 1, in <module>\n  File "/usr/local/lib/python3.12/socket.py", line 841, in create_connection\n    for res in getaddrinfo(host, port, 0, SOCK_STREAM):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/usr/local/lib/python3.12/socket.py", line 978, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -3] Temporary failure in name resolution\n', 'oom_killed': False, 'runtime': 'runc', 'seconds': 1.242}
+analyst 2464511dd68341c8ad7903cbdbddc523 approval_required [] [] Xác nhận gửi yêu cầu này đến ERP?
+{'thread_id': '2464511dd68341c8ad7903cbdbddc523', 'status': 'done', 'interrupt': None, 'tool_calls': ['create_credit_request'], 'denied_tools': [], 'answer': 'Yêu cầu R-412736050292023715672136 · submitted · đã gửi'}
+analyst 2464511dd68341c8ad7903cbdbddc523 approval_required [] [] Xác nhận gửi yêu cầu này đến ERP?
+{'thread_id': '2464511dd68341c8ad7903cbdbddc523', 'status': 'done', 'interrupt': None, 'tool_calls': ['create_credit_request'], 'denied_tools': [], 'answer': 'Yêu cầu R-412736050292023715672136 · submitted · đã tồn tại'}
+viewer=403 replay adds 0 rows
