@@ -208,6 +208,8 @@ services:
       test: ["CMD","python","-c","import urllib.request as u;u.urlopen('http://localhost:4000/health/liveliness')"]
   pipeline:
     <<: *app
+    depends_on:
+      minio: {condition: service_healthy}
     networks: [core-net, agents-net, obs-net]
     mem_limit: 1450m
     ports: ["127.0.0.1:28116:8000"]

@@ -48,7 +48,7 @@ def wait(fn, seconds=240):
         time.sleep(3)
 
 def init():
-    os.umask(0o077) if os.name!="nt" else None
+    mask=os.umask(0o077) if os.name!="nt" else None
     WORK.mkdir(exist_ok=True)
     path=Path(".env")
     current=env() if path.exists() else {}
@@ -64,6 +64,8 @@ def init():
     if not llm.exists():
         llm.write_text("LLM_MODEL=openai/qwen\nLLM_API_KEY="+secrets.token_hex(20)+"\n")
     llm.chmod(0o600)
+    if mask is not None:
+        os.umask(mask)
     local=env(llm).get("LLM_MODEL")=="openai/qwen"
     gateway=Path("config/gateway.yaml").read_text()
     gateway=gateway.replace("# local-base","api_base: http://qwen:8080/v1" if local else "")
@@ -103,7 +105,11 @@ def up():
        "mcp-actions","litellm","sandbox-runner","research-agent","agent-api","prometheus","grafana")
     keys()
     if not request(28116,"/publication",token=env()["PIPELINE_TOKEN"]):
-        wait(lambda: step("bronze")["changed"])
+        def snapshot():
+            step("bronze")
+            tables=request(28116,"/tables",token=env()["PIPELINE_TOKEN"])
+            return tables.get("bronze/cdc",{}).get("rows",0)>=2500
+        wait(snapshot)
         for name in ["silver","contract","gold","publish"]:
             print(name,step(name))
     for name in ["docs_bronze","docs_silver","docs_contract","docs_embed"]:
