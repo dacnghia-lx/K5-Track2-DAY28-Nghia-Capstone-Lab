@@ -67,7 +67,8 @@ x-lf: &lf
     LANGFUSE_INIT_USER_EMAIL: admin@day28.local
     LANGFUSE_INIT_USER_NAME: Nghia
     LANGFUSE_INIT_USER_PASSWORD: ${LF_PASS}
-    NODE_OPTIONS: "--max-old-space-size=640"
+    HOSTNAME: "0.0.0.0"
+    NODE_OPTIONS: "--max-old-space-size=1500"
 services:
   postgres:
     image: pgvector/pgvector:pg16
@@ -235,8 +236,9 @@ services:
       airflow: {condition: service_healthy}
     healthcheck:
       <<: *check
-      interval: 60s
-      test: ["CMD-SHELL","airflow jobs check --job-type SchedulerJob --hostname \"$$(hostname)\""]
+      interval: 20s
+      timeout: 15s
+      test: ["CMD","python","-c","import urllib.request as u, json; assert json.load(u.urlopen('http://airflow:8080/health'))['scheduler']['status']=='healthy'"]
   mcp-data:
     <<: *app
     networks: [core-net,agents-net,obs-net]
@@ -320,13 +322,15 @@ services:
   langfuse-web:
     <<: *lf
     image: langfuse/langfuse:3.227.1
-    mem_limit: 1200m
+    mem_limit: 2100m
     ports: ["127.0.0.1:28109:3000"]
     healthcheck:
       <<: *check
       test: ["CMD","node","-e","fetch('http://127.0.0.1:3000/api/public/health').then(r=>process.exit(r.ok?0:1))"]
   langfuse-worker:
     <<: *lf
+    depends_on:
+      langfuse-web: {condition: service_healthy}
     image: langfuse/langfuse-worker:3.227.1
     mem_limit: 1100m
     healthcheck:

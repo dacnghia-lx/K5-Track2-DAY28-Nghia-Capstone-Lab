@@ -37,4 +37,3 @@ mcp_servers:
     transport: http
     auth_type: bearer_token
     allow_all_keys: true
-
