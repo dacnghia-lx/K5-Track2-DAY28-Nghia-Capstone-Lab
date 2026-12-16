@@ -1,0 +1,137 @@
+Local clone / COMPOSE_PROJECT_NAME=vin-day28-check / SEED=47
+
+Start: 2026-12-16T18:14:37.7845862+07:00
+89043543e4811520916c47cb2e5d814391ae5c03
+NAME                STATUS              CONFIG FILES
+make up exit 0 2026-12-16T18:19:46.7625499+07:00
+agent-api Up 3 minutes (healthy)
+airflow Up About a minute (healthy)
+clickhouse Up 3 minutes (healthy)
+connect Up 4 minutes (healthy)
+grafana Up 3 minutes (healthy)
+kafka Up 4 minutes (healthy)
+langfuse-web Up 3 minutes (healthy)
+langfuse-worker Up 2 minutes (healthy)
+litellm Up 3 minutes (healthy)
+mcp-actions Up 3 minutes (healthy)
+mcp-data Up 3 minutes (healthy)
+mcp-knowledge Up 3 minutes (healthy)
+minio Up 4 minutes (healthy)
+pipeline Up 4 minutes (healthy)
+postgres Up 4 minutes (healthy)
+prometheus Up 3 minutes (healthy)
+qdrant Up 4 minutes (healthy)
+qwen Up 4 minutes (healthy)
+redis Up 3 minutes (healthy)
+research-agent Up 3 minutes (healthy)
+sandbox-runner Up 3 minutes (healthy)
+scheduler Up 28 seconds (healthy)
+vllm-embedding Up 4 minutes (healthy)
+make test exit 0 2026-12-16T18:22:14.3925016+07:00
+second make up exit 0 2026-12-16T18:22:26.2670388+07:00
+make test 2 exit 0 2026-12-16T18:23:28.1443418+07:00
+make test 3 exit 0 2026-12-16T18:24:54.5456919+07:00
+
+
+clean-boot (filtered output)
+Volume vin-day28-check_objects Created
+Volume vin-day28-check_vectors Created
+Volume vin-day28-check_broker Created
+Volume vin-day28-check_pg Created
+Network vin-day28-check_obs-net Created
+Network vin-day28-check_agents-net Created
+Network vin-day28-check_models Created
+Network vin-day28-check_core-net Created
+Container vin-day28-check-qwen-1 Created
+Container vin-day28-check-vllm-embedding-1 Created
+Container vin-day28-check-kafka-1 Created
+Container vin-day28-check-qdrant-1 Created
+Container vin-day28-check-postgres-1 Created
+Container vin-day28-check-minio-1 Created
+Container vin-day28-check-connect-1 Created
+Container vin-day28-check-pipeline-1 Created
+Container vin-day28-check-minio-1 Healthy
+Container vin-day28-check-kafka-1 Healthy
+Container vin-day28-check-postgres-1 Healthy
+Container vin-day28-check-pipeline-1 Healthy
+Container vin-day28-check-vllm-embedding-1 Healthy
+Container vin-day28-check-qdrant-1 Healthy
+Container vin-day28-check-connect-1 Healthy
+Container vin-day28-check-qwen-1 Healthy
+Container vin-day28-check-register-cdc-run-8d555dfefe71 Created
+Volume vin-day28-check_queue Created
+Volume vin-day28-check_gf Created
+Volume vin-day28-check_tsdb Created
+Volume vin-day28-check_ch Created
+Network vin-day28-check_sandbox-net Created
+Container vin-day28-check-mcp-actions-1 Created
+Container vin-day28-check-mcp-knowledge-1 Created
+Container vin-day28-check-redis-1 Created
+Container vin-day28-check-grafana-1 Created
+Container vin-day28-check-research-agent-1 Created
+Container vin-day28-check-clickhouse-1 Created
+Container vin-day28-check-mcp-data-1 Created
+Container vin-day28-check-agent-api-1 Created
+Container vin-day28-check-litellm-1 Created
+Container vin-day28-check-sandbox-runner-1 Created
+Container vin-day28-check-prometheus-1 Created
+Container vin-day28-check-langfuse-web-1 Created
+Container vin-day28-check-langfuse-worker-1 Created
+Container vin-day28-check-redis-1 Healthy
+Container vin-day28-check-clickhouse-1 Healthy
+Container vin-day28-check-langfuse-web-1 Healthy
+Container vin-day28-check-prometheus-1 Healthy
+Container vin-day28-check-grafana-1 Healthy
+Container vin-day28-check-sandbox-runner-1 Healthy
+Container vin-day28-check-agent-api-1 Healthy
+Container vin-day28-check-research-agent-1 Healthy
+Container vin-day28-check-mcp-data-1 Healthy
+Container vin-day28-check-mcp-knowledge-1 Healthy
+Container vin-day28-check-mcp-actions-1 Healthy
+Container vin-day28-check-litellm-1 Healthy
+Container vin-day28-check-langfuse-worker-1 Healthy
+Volume vin-day28-check_airlogs Created
+Container vin-day28-check-airflow-1 Created
+Container vin-day28-check-scheduler-1 Created
+Container vin-day28-check-airflow-1 Healthy
+Container vin-day28-check-scheduler-1 Healthy
+silver {'changed': True, 'rows': 2500}
+contract {'changed': True, 'rows': 0, 'versions': {'accounts': 0, 'orders': 0, 'credit_requests': 0}, 'checks': 19, 'failed': {}, 'ok': True, 'contract': 'b45bfaa995e5f73590a1576e86db8c77696721d1a917130063299a6e1f9339de'}
+gold {'changed': True, 'rows': 200, 'versions': {'accounts': 0, 'orders': 0, 'credit_requests': 0}, 'gold_version': 0, 'region_version': 0, 'bronze': 0, 'source_ms': 1797419766187}
+publish {'changed': True, 'rows': 200, 'versions': {'accounts': 0, 'orders': 0, 'credit_requests': 0}, 'gold_version': 0, 'region_version': 0, 'bronze': 0, 'source_ms': 1797419766187, 'published_at': '2026-12-16T11:17:58.498133+00:00', 'published_seconds': 1797419878.4981265, 'cdc_delay': 112.3111264705658}
+docs_bronze {'changed': True, 'rows': 43}
+docs_silver {'changed': True, 'rows': 43}
+docs_contract {'changed': True, 'rows': 0, 'versions': {'documents': 0}, 'checks': 6, 'failed': {}, 'ok': True, 'contract': '35a18b0a2795e4ed560dcd6243308077895fe01e1c7f4cee546544bac3df1e76'}
+docs_embed {'changed': True, 'rows': 43}
+Ready at http://127.0.0.1:28101
+
+clean-restart (filtered output)
+Container vin-day28-check-kafka-1 Healthy
+Container vin-day28-check-minio-1 Healthy
+Container vin-day28-check-vllm-embedding-1 Healthy
+Container vin-day28-check-postgres-1 Healthy
+Container vin-day28-check-pipeline-1 Healthy
+Container vin-day28-check-qwen-1 Healthy
+Container vin-day28-check-qdrant-1 Healthy
+Container vin-day28-check-connect-1 Healthy
+Container vin-day28-check-register-cdc-run-03817411f79c Created
+Container vin-day28-check-redis-1 Healthy
+Container vin-day28-check-clickhouse-1 Healthy
+Container vin-day28-check-langfuse-web-1 Healthy
+Container vin-day28-check-mcp-data-1 Healthy
+Container vin-day28-check-litellm-1 Healthy
+Container vin-day28-check-research-agent-1 Healthy
+Container vin-day28-check-mcp-actions-1 Healthy
+Container vin-day28-check-prometheus-1 Healthy
+Container vin-day28-check-mcp-knowledge-1 Healthy
+Container vin-day28-check-sandbox-runner-1 Healthy
+Container vin-day28-check-agent-api-1 Healthy
+Container vin-day28-check-langfuse-worker-1 Healthy
+Container vin-day28-check-grafana-1 Healthy
+Container vin-day28-check-airflow-1 Healthy
+Container vin-day28-check-scheduler-1 Healthy
+docs_bronze {'changed': False, 'rows': 0}
+docs_silver {'changed': False, 'rows': 0}
+docs_contract {'changed': True, 'rows': 0, 'versions': {'documents': 0}, 'checks': 6, 'failed': {}, 'ok': True, 'contract': '35a18b0a2795e4ed560dcd6243308077895fe01e1c7f4cee546544bac3df1e76'}
+docs_embed {'changed': False, 'rows': 0}
+Ready at http://127.0.0.1:28101

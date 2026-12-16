@@ -1,6 +1,7 @@
 # Báo cáo Day 28 · Trợ lý dữ liệu nội bộ
 
-**Nguyễn Đắc Tuấn Nghĩa · 2A202603442 · [dacnghia-lx](https://github.com/dacnghia-lx)**  
+**Nguyễn Đắc Tuấn Nghĩa · 2A202603442 · [dacnghia-lx](https://github.com/dacnghia-lx)**
+
 Ngày thực nghiệm 16/12/2026. Thời điểm trong log dùng UTC, giờ trên giao diện là UTC+7.
 
 ## 1. Kiến trúc
@@ -63,6 +64,16 @@ Bộ chạy đăng nhập bằng JWT thật, đối chiếu công cụ, nội du
 | [20261216T110658Z](../evidence/test-20261216T110658Z.txt) | 10/10 | 43,98 s | Đạt |
 
 Ba lượt liên tiếp có đủ ca 4, 7, 10. Trước đó, [lượt 11:01:58](../evidence/test-20261216T110158Z.txt) đạt 10 ca chức năng nhưng lệnh trả lỗi vì Langfuse không giữ được trace đầu tiên. Lượt này được giữ riêng để đối chiếu.
+
+### Khởi động từ bản clone riêng
+
+Để kiểm tra lại sau khi sửa lỗi, tôi dùng bản clone của commit `8904354` với `SEED=47`, bí mật sinh mới và volume trống trong project `vin-day28-check`. Máy đã có image, bộ nhớ đệm build và trọng số. [Nhật ký khởi động](../evidence/clean-start.txt) ghi lần đầu từ 18:14:37 đến 18:19:46 giờ Việt Nam, khoảng 309 giây. Lần gọi lại `make up` cũng trả mã 0. Bronze tài liệu, Silver tài liệu và bước tạo vector đều báo không thay đổi. Khi chạy lượt kiểm thử đầu, swap WSL đã đầy và có lúc Qwen chỉ sinh khoảng 0,43 token/giây. Cần tính đến độ trễ này khi dùng máy có ít RAM.
+
+| Lượt trên seed 47 và log | Đạt | Thời gian | Trace và log |
+|---|---:|---:|---|
+| [20261216T111950Z](../evidence/seed47-test-20261216T111950Z.txt) | 10/10 | 143,34 s | Đạt |
+| [20261216T112226Z](../evidence/seed47-test-20261216T112226Z.txt) | 10/10 | 61,12 s | Đạt |
+| [20261216T112328Z](../evidence/seed47-test-20261216T112328Z.txt) | 10/10 | 85,60 s | Đạt |
 
 [Thử tải nhỏ](../evidence/probes.txt) với 12 lượt đọc CRM qua MCP, tối đa 3 lượt đồng thời, mất 0,928 giây. p50 là 0,218 giây, p95 là 0,262 giây. Đây là độ trễ của công cụ đọc, chưa gồm thời gian suy luận chat. Có thể chạy lại bằng `python -m tests.probe`.
 
