@@ -1,0 +1,28 @@
+version: 1
+sources:
+  accounts_present: SELECT (count(*)=0)::INT FROM accounts
+  accounts_unique: SELECT count(*)-count(DISTINCT id) FROM accounts
+  accounts_fields: SELECT count(*) FROM accounts WHERE trim(display_name)='' OR trim(region)='' OR NOT regexp_full_match(id,'C-[0-9]+')
+  segment: SELECT count(*) FROM accounts WHERE segment NOT IN ('sme','mid','enterprise')
+  account_status: SELECT count(*) FROM accounts WHERE status NOT IN ('active','paused','pending')
+  credit_nonnegative: SELECT count(*) FROM accounts WHERE credit_vnd<0
+  segment_cap: SELECT count(*) FROM accounts WHERE credit_vnd > CASE segment WHEN 'sme' THEN 400000000 WHEN 'mid' THEN 2000000000 WHEN 'enterprise' THEN 10000000000 END
+  orders_present: SELECT (count(*)=0)::INT FROM orders
+  orders_unique: SELECT count(*)-count(DISTINCT id) FROM orders
+  order_amount: SELECT count(*) FROM orders WHERE amount_vnd<0
+  order_status: SELECT count(*) FROM orders WHERE status NOT IN ('draft','confirmed','paid')
+  order_owner: SELECT count(*) FROM orders ANTI JOIN accounts ON account_id=accounts.id
+  requests_present: SELECT (count(*)=0)::INT FROM credit_requests
+  requests_unique: SELECT count(*)-count(DISTINCT id) FROM credit_requests
+  requests_key: SELECT count(*)-count(DISTINCT idempotency_key) FROM credit_requests
+  request_reason: SELECT count(*) FROM credit_requests WHERE trim(reason)='' OR trim(idempotency_key)=''
+  requested_amount: SELECT count(*) FROM credit_requests WHERE requested_vnd<=0
+  request_status: SELECT count(*) FROM credit_requests WHERE status NOT IN ('submitted','approved','rejected')
+  request_owner: SELECT count(*) FROM credit_requests ANTI JOIN accounts ON account_id=accounts.id
+documents:
+  documents_present: SELECT (count(*)=0)::INT FROM documents
+  documents_unique: SELECT count(*)-count(DISTINCT id) FROM documents
+  documents_id: SELECT count(*) FROM documents WHERE NOT regexp_full_match(id,'DOC-[A-Z0-9_-]+-[0-9]+')
+  documents_role: SELECT count(*) FROM documents WHERE min_role NOT IN ('viewer','analyst','admin')
+  documents_category: SELECT count(*) FROM documents WHERE category NOT IN ('credit','order','data','ops','privacy','agent','vendor')
+  documents_text: SELECT count(*) FROM documents WHERE trim(title)='' OR trim(content)=''

@@ -1,0 +1,8 @@
+*
+!requirements*.txt
+!app
+!app/*.py
+!config
+!config/*.yaml
+**/__pycache__
+!config/*.sql

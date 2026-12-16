@@ -1,0 +1,8 @@
+<clickhouse>
+  <mark_cache_size>67108864</mark_cache_size>
+  <uncompressed_cache_size>33554432</uncompressed_cache_size>
+  <max_server_memory_usage_to_ram_ratio>0.90</max_server_memory_usage_to_ram_ratio>
+  <logger><level>warning</level></logger>
+  <query_log remove="1"/><trace_log remove="1"/><metric_log remove="1"/>
+  <asynchronous_metric_log remove="1"/><text_log remove="1"/>
+</clickhouse>
